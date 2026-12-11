@@ -1,0 +1,28 @@
+React Note 
+
+Virtual Dom ko update karne wali algorithm hai fiber or virtual dom kaam kaise karta hai
+tree mein jidher change or update hai usko hi karta hai.
+
+Key Feature :- 
+1. Ability to pause
+2. abort 
+3. reuse work as new update  
+4. The ability to assign priority to different type of updates.
+
+
+- Reconciliation :- react ki 1 algorithm hai kisko update karna hai kisko change karna hai or nhi karna hai.
+Reconciliation difference check karne ke liye use hota hai.
+Reconciliation hai kya yah hi o algorithm hai jisko behind the scene virtual dom bolte hai 
+
+-------------------
+
+devDependencies hai o bs development ke time kaam aata hai build hone ke baad uska kuch kaam nhi.
+
+---------------------------------------------------------------------------------------
+
+useCallback :- is a react hook that lets you cache a function definition between re-render.
+means :- mere pass 1 function hai usko jitna ho sake utna cache matlab usko memory
+          mein rakh lo aur agar mein usko dubara se run karu toh jitna part phele ka use hota hai.
+          usko use karlo aur jo nhi ho pa raha o na sahi.
+
+useCallback(()=>{},[dependencies])  

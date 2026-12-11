@@ -33,6 +33,14 @@ function App() {
 
     {/* <button onClick={() => setCounter(counter + 1)}>Add Value</button>
     <button onClick={() => setCounter(counter - 1)}>Remove Value</button> */}
+
+    {/* <button onClick={()=> {if (counter < 20) {
+          setCounter(counter + 1)
+        } {
+          
+        }}} > Add Counter</button> <br /><br />
+        <button onClick={()=> {if (counter > 0) {setCounter(counter - 1)} {
+        }}}>Remove Counter</button> */}
       
     </>
   )
