@@ -1,4 +1,4 @@
-React Note 
+.React Note 
 
 Virtual Dom ko update karne wali algorithm hai fiber or virtual dom kaam kaise karta hai
 tree mein jidher change or update hai usko hi karta hai.
@@ -26,3 +26,68 @@ means :- mere pass 1 function hai usko jitna ho sake utna cache matlab usko memo
           usko use karlo aur jo nhi ho pa raha o na sahi.
 
 useCallback(()=>{},[dependencies])  
+
+-> useEffect :- component load hoga tab kya dikhna hai 
+-> useState  :- API ka data store karta hai 
+
+
+-------------------------------------------------------------------------------------------
+
+jaise hum react-router-dom ko install karte hai toh humko do iss milta hai use karne ke liye 
+
+1>. Link
+2>. NavLink
+
+ *  Difference Between Link & NavLink
+
+1>. Dono almost same hi hai but NavLink mein thore se aur feature functionality milta hai.
+
+  1> Link>. link hum use karte hai <a/> tag ke liye
+ toh <a/> use karna chahiye kya react mein nhi q ki a tag pure page ko refresh karta hai isliye <a/> tag ki jagah <link/> tag use karte hai.
+
+ but <Link/> hRef ki jagah to use karte hai Link tag ke ander 
+
+  2> NavLink>. NavLink use karte hai highlight karwane ke liye jaise Home page per hai toh navbar mein Home ka color oragne hai 
+                    aur sab ka black phir About pe hover kiya toh Orange hoga .
+               kaise use karenge ClassName mein 1 callback pass karenge. () => `` breaktis ke ander sab likhenge 
+                    aur iske ander humko 1 variable bhi milta hai isActive 
+
+notes: React Router DOM mein Outlet ka use nested routes ke components ko display karne ke liye hota hai.
+
+Component              	Kaam
+BrowserRouter       	Routing system provide karta hai
+Routes              	Routes ko group karta hai
+Route               	URL aur component ko connect karta hai
+Link	                Page navigation karta hai
+Outlet              	Nested route render karta hai
+useNavigate         	JavaScript se navigate karta hai
+useParams           	URL parameters access karta hai
+
+Link ka fayda:
+- URL change hota hai.
+- Full page reload ki zarurat nahi padti.
+- React Router navigation manage karta hai.
+
+
+  ** BrowserRouter, Routes aur Route mein difference
+         Ye teen concepts bahut important hain.
+            1>    BrowserRouter  -> Puri application ko routing facility deta hai.
+            2>    Routes   -> Available routes ko manage karta hai.
+            3>    Route    -> Home  Route About  Route  Contact
+
+->  Outlet :- Maan lo tum chahte ho ki Header aur Footer har page par same rahein.
+              Toh baar-baar Header aur Footer import karne ki zarurat nahi hai.
+              Ek Layout component bana lo:
+
+
+-> useParams:- url se is koi dale 102 toh o website mein dikhna chahiye uske use use karte hai.
+                    useParams ko use karenge jis page per karna hai usper import karenge react-route-dom se
+                phir destructuting ka lenge const {id} = useParams() aisa kar ke but jo mein.jsx file mein likha hoga o 
+                    hi idher likhna hoga.
+
+        Notes:- Dynamic value kaise le url se  
+
+-> loader   :- route ke ander jaise path or element karte hai vaise hi loader bhi hota hai iska kaam hai ki 
+                    cursor jidher bhi point hota hai udher api fetch kar deta hai click karne se phele 
+                humko click karene se phele hi agar api fetch karwana hai toh loader ka use karenge.
+                    isse thora sa optimis hota hai. useEffect se bhi phele data fetching suru ho jayega.
