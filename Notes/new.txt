@@ -91,3 +91,6 @@ Link ka fayda:
                     cursor jidher bhi point hota hai udher api fetch kar deta hai click karne se phele 
                 humko click karene se phele hi agar api fetch karwana hai toh loader ka use karenge.
                     isse thora sa optimis hota hai. useEffect se bhi phele data fetching suru ho jayega.
+
+ -> useEffect() aur loader() dono API se data fetch kar sakte hain, lekin dono ka 
+            execution time aur use case alag hai.
