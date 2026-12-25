@@ -94,3 +94,26 @@ Link ka fayda:
 
  -> useEffect() aur loader() dono API se data fetch kar sakte hain, lekin dono ka 
             execution time aur use case alag hai.
+
+--------------------------------------NEW Topic------------------------------------------------
+
+-> ContextAPI || 2nd Name is Props deling -> humko data pass karna hai 5 to 6 component ke ander 
+                 hai toh humko sab ko props ke though pass karna padega but agar hum
+            ContextAPI ka use kare toh hum easily without props pass kiye bhi yah kaam kar sakte hai.
+        
+    Notes:- ContextAPI state management ke liye use karte hai same or bhi chiz hai jo hum use 
+                karte hai ya sab chiz 1 hi chiz ke liye use karte hai. 
+            1>. Redux
+            2>. Redux ToolKit (RTK)
+            3>. Zustand 
+
+-> 1 folder bana lenge context uske ander Context.js file bana lenge haa iske ander sirf javascript 
+        hi hota hai. 1 variable declare karte hai React.createContext()
+    aur data provider use karte hai data pass karne ke liye aur jo bhi variable declare kiya
+        hai.
+        ex:- const UserContext = React.createContext();
+        export default UserContext;
+
+        <UserContext>
+        iske ander jo bhi chiz pass karna hai 
+        </UserContext>
