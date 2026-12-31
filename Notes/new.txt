@@ -117,3 +117,18 @@ Link ka fayda:
         <UserContext>
         iske ander jo bhi chiz pass karna hai 
         </UserContext>
+
+
+-------------------- LocalStorage --------------------------
+
+local Storage mein 2 type hote hai.
+1>. LocalStorage.setItem
+2>. LocalStorage.getItem
+
+yah allow karta hai key or value mein sahi chixe rakhna.
+1 hi issue hai isme isme value String format mein raheta hai. toh value lete time ya phir
+dete time uska value JSON mein convert karna padta hai.
+
+ab hum LocalStorage se get kartwate hai toh sab String mein aayega uske liye 
+  JSON.parse(LocalStorage.getItem("anything name"))
+  JSON.stringfy -> json se string mein convert karta hai.

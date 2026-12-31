@@ -1,0 +1,25 @@
+import { createContext, useContext } from "react";
+
+export const TodoContext = createContext({
+    todos:[
+        {
+            id: 1,
+            todo: "Todo msg",
+            completed: false, 
+        }
+
+    ],
+    addTodo: (todo) =>{},
+    updateTodo: (id, todo) => {},
+    deleteTodo: (id) => {},
+    toggleComplete: (id) => {}
+}) 
+
+// idher hum function bana sakte hai but function ke ander functionality app.jsx mein hi 
+//   karte hai. 
+
+export const useTodo = () => {
+    return useContext(TodoContext)
+}
+
+export const TodoProvider = TodoContext.Provider
