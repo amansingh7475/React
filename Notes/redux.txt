@@ -1,0 +1,33 @@
+React 1 library hai aur react-dom apne aap mein 1 agal library hai aur react ko agar
+Browser per run karwana hai toh react-dom chahiye aur MOBILE pe karwana hai toh React-Native.
+
+Redux apne aap mein 1 indipendente state management library hai 
+
+Redux ko use karne ke liye huko dono chhaiye Redux aur React-Redux 
+- redux ke sath connection dene ke liye use kkarte hai react-redux ko.
+
+-Difference Between Context API vs Redux
+-> Data flow karna. data flow ka kaam yah hai ki data 1 hi tarah se store ke ander jaye 
+    aur update ho jaye.
+-> Single source of truth hona chahiye. matlab 1 hi store hona chhaiye.
+-> State ko sirf read only hona chahiye.
+
+-> You should never modifiy your state. and never muted your state.
+-> Changes jo bhi hone chhaiye store mein o function ke though hi hona chahiye directly
+    koi bhi change nhi hone chahiye.
+
+-> redux se phele FLUX tha isme Data flow hone hi thora dificult tha is liye hum redux per gye.
+
+:- And redux se humne upgrade Q ki.
+-> Q ki redux mein kuch problem ho raha tha redux thunk || kuch middleware yah sab mein 
+        setup mein bohat dificulity hoti thi.
+
+:- Redux-Toolkit -> is liye redux-toolkit aaya. redux-toolkit kya tha betterys included.
+
+:- reducer:- reducer ke ander hum 1 function banate hai toh hume 2 is milta hai.
+                1>. state -> state mein initial value ka hai yah rakhta hai.
+                2>. action -> id chahiye na kuch karne ke liye 
+
+:- useDispatch :- Dispatch 1 reducer ko use karke store mein value add karta hai ya changes karta hai.
+
+1 hi store file hota hai 
