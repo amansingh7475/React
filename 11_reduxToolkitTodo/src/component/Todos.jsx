@@ -8,7 +8,7 @@ function Todos() {
 
   return (
     <div>
-      {todos.map((todo)=>{
+      {todos.map((todo) => (
         <li key={todo.id}>
             {todo.text}
             <button
@@ -30,7 +30,7 @@ function Todos() {
               </svg>
             </button>
         </li>
-      })}
+      ))}
     </div>
   )
 }

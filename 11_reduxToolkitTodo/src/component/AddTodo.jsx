@@ -9,7 +9,10 @@ function AddTodo() {
 
     const addTodoHandler = (e) => {
         e.preventDefault()
-        dispatch(addTodo(input))
+        const todoText = input.trim()
+        if (!todoText) return
+
+        dispatch(addTodo(todoText))
         setInput('')
     }
 
